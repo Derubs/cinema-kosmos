@@ -27,27 +27,6 @@
 - flake8, radon (метрики сложности и стиля);
 - Git / GitHub, VS Code, Draw.io.
 
-## Как запустить
-
-```bash
-# 1. Клонировать репозиторий
-git clone https://github.com/Derubs/cinema-kosmos.git
-cd cinema-kosmos
-
-# 2. Создать виртуальное окружение и установить зависимости
-python -m venv .venv
-.venv\Scripts\activate          # Windows
-pip install -r requirements.txt
-
-# 3. Создать и наполнить базу данных (если файла project.db нет)
-python -m src.db.seed_db
-
-# 4. Запустить приложение
-python run.py
-```
-
-Приложение откроется по адресу <http://127.0.0.1:5000>.
-
 Тестовые учётные записи:
 
 | Логин | Пароль | Роль |
